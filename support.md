@@ -2,7 +2,7 @@
 
 Need help with Another Chess Game? Have a question, found a bug, or want to share feedback?
 
-Contact us at **bfurie7@gmail.com**.
+Contact us at **billy@anotherchessgame.com**.
 
 We aim to respond to support requests as soon as possible.
 
