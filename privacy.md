@@ -54,4 +54,4 @@ We may update this policy to reflect changes to our game or data practices. Upda
 
 For questions about this privacy policy or requests regarding your data, contact:
 
-**bfurie7@gmail.com**
+**billy@anotherchessgame.com**
